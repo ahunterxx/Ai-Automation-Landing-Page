@@ -49,8 +49,8 @@ export default function Home() {
               your n8n automations.
             </p>
             <div className="flex flex-col items-center gap-4 md:flex-row md:items-center">
-              <CTAButton href="#chat">Get Started Today</CTAButton>
-              <CTAButton href="#contact" variant="secondary">
+              <CTAButton href="/get-started">Get Started Today</CTAButton>
+              <CTAButton href="/get-started" variant="secondary">
                 Talk with an expert
               </CTAButton>
             </div>
@@ -78,7 +78,7 @@ export default function Home() {
             <p className="text-lg font-semibold text-[#0d1b36]">
               Ready to automate your business with AI?
             </p>
-            <CTAButton href="/chat/dental-clinic" icon={<span>⚡️</span>}>
+            <CTAButton href="/get-started" icon={<span>⚡️</span>}>
               Get Started Today
             </CTAButton>
           </section>
